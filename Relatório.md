@@ -1,5 +1,6 @@
 # BeHealthyCode
 Sobre o projeto
+
 O Be Healthy é um projeto de aplicação web desenvolvido com o objetivo de facilitar o acesso da população de Viçosa (MG) a informações sobre a Atenção Primária à Saúde. A proposta é reunir, em um único ambiente, informações úteis sobre postos de saúde, horários de atendimento, serviços oferecidos e orientações básicas para os cidadãos.
 
 Com o lema "Informação • Acesso • Cuidado", a plataforma busca tornar a consulta dessas informações mais simples, organizada e acessível, contribuindo para aproximar a comunidade dos serviços públicos de saúde.
